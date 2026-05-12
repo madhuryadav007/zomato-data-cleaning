@@ -1,0 +1,19 @@
+DATA CLEANING REPORT
+========================================
+Generated: 2026-05-12 15:56
+
+Rows before: 9551
+Rows after:  9551
+Columns before: 21
+Columns after:  22
+
+STEPS APPLIED:
+----------------------------------------
+Step 1: Removed 0 duplicate rows
+Step 2: Standardised column names to snake_case
+Step 3: Filled 9 missing cuisine values with 'Unknown'
+Step 4: Converted aggregate_rating to numeric, filled nulls with 0
+Step 5: Standardised 4 yes/no columns to Title Case
+Step 6: Removed 0 rows with negative votes
+Step 7: Added derived column 'rating_category'
+Step 8: Standardised city names to Title Case
